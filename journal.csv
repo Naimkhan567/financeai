@@ -1,0 +1,19 @@
+date,voucher,account,type,activity,debit,credit
+2026-10-01,V01,Bank,Asset,,5000000,0
+2026-10-01,V01,Share capital,Equity,Financing,0,5000000
+2026-10-05,V02,Equipment,Asset,Investing,600000,0
+2026-10-05,V02,Bank,Asset,,0,600000
+2026-10-12,V03,Bank,Asset,,450000,0
+2026-10-12,V03,Service fee income,Income,Operating,0,450000
+2026-10-28,V04,Salary expense,Expense,Operating,300000,0
+2026-10-28,V04,Bank,Asset,,0,300000
+2026-11-03,V05,Rent expense,Expense,Operating,80000,0
+2026-11-03,V05,Bank,Asset,,0,80000
+2026-11-10,V06,Accounts receivable,Asset,Operating,520000,0
+2026-11-10,V06,Service fee income,Income,Operating,0,520000
+2026-11-18,V07,Bank,Asset,,400000,0
+2026-11-18,V07,Accounts receivable,Asset,Operating,0,400000
+2026-11-28,V08,Salary expense,Expense,Operating,300000,0
+2026-11-28,V08,Bank,Asset,,0,300000
+2026-11-30,V09,Depreciation,Expense,,10000,0
+2026-11-30,V09,Accumulated depreciation,Asset,,0,10000
